@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oftalmologista em Laranjal Paulista | Dr. Gabriel Voltani</title>
+<meta name="description" content="Consulta oftalmológica, exame de vista e avaliação de catarata, glaucoma e córnea em Laranjal Paulista/SP com o Dr. Gabriel Voltani. Agende pelo WhatsApp.">
+<meta property="og:title" content="Dr. Gabriel Voltani · Oftalmologista em Laranjal Paulista">
+<meta property="og:description" content="Consulta oftalmológica completa, exame de vista, catarata, glaucoma e córnea. Agende pelo WhatsApp.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/simbolo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/gabriel-voltani-oftalmologista.webp">
+<style>
+:root{--pet:#173B4D;--verde:#378C86;--nev:#99C4C7;--bm:#F6F8F6;--graf:#27363D;--tint:#E2EDEE;--w:#fff;--pad:390px;--max:1140px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',sans-serif;color:var(--graf);background:var(--bm);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(var(--max),100% - 48px);margin-inline:auto}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
+h1,h2,h3{font-family:'Instrument Serif',serif;font-weight:400;color:var(--pet);letter-spacing:-.01em;line-height:1.03}
+h1 em,h2 em{color:var(--verde);font-style:italic}
+.on-dark h2{color:#fff}.on-dark h2 em{color:var(--nev)}
+.eye{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);margin-bottom:24px}
+.eye:before{content:"";width:32px;height:1px;background:currentColor;flex:none}
+.on-dark .eye{color:var(--nev)}
+.muted{color:rgba(39,54,61,.82)}
+/* botão pílula */
+.btn{display:inline-flex;align-items:center;gap:22px;padding:8px 8px 8px 30px;border-radius:999px;background:var(--pet);color:#fff;font-weight:500;font-size:17px;position:relative;overflow:hidden;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn i{width:52px;height:52px;border-radius:50%;background:var(--verde);display:grid;place-items:center;flex:none}
+.btn i svg{width:16px;height:14px}
+.btn.claro{background:#fff;color:var(--pet)}.btn.claro i{background:var(--pet)}
+.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);animation:brilho 3.5s infinite}
+@keyframes brilho{0%{left:-60%}60%,100%{left:130%}}
+.star{width:12px;height:12px;flex:none;color:var(--verde)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(23,59,77,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+header .logo img{height:54px;width:auto}
+nav{display:flex;gap:36px;font-size:15px;font-weight:500}
+nav a:hover{color:var(--verde)}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--bm)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:end;min-height:760px}
+.hero-txt{padding:120px 0 110px;position:relative;z-index:2;max-width:640px}
+.hero .pre{font-size:12px;line-height:1.7}
+.hero h1{font-size:78px;line-height:1;letter-spacing:-.015em;margin-bottom:30px}
+.hero h1 em{display:block}
+.hero p.sub{font-size:18px;max-width:540px;margin-bottom:34px}
+.selo{display:flex;align-items:center;gap:10px;font-size:14px;margin-top:22px}
+.reg{font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(39,54,61,.6);margin-top:20px}
+.hero-img{position:relative;align-self:end;display:flex;justify-content:center}
+.hero-img img{width:100%;max-width:620px;height:auto;position:relative;z-index:1}
+.hero .wm{position:absolute;width:860px;left:44%;top:30px;opacity:.06;pointer-events:none}
+/* faixa */
+.faixa{background:#fff;padding:46px 0}
+.faixa .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.faixa b{display:flex;align-items:center;gap:10px;font-weight:500;font-size:16px;color:var(--pet)}
+.faixa span{display:block;font-size:14px;line-height:1.5;color:rgba(39,54,61,.7);margin-top:8px}
+/* serviços */
+.servicos{display:grid;grid-template-columns:820px 1fr;background:var(--tint)}
+.servicos>img{width:100%;height:100%;object-fit:cover}
+.servicos .cont{padding:130px var(--pad) 130px 110px;max-width:1100px}
+.servicos h2{font-size:54px;margin-bottom:24px}
+.lista{border-top:1px solid rgba(23,59,77,.15);margin:32px 0 36px}
+.lista li{list-style:none;display:flex;gap:28px;padding:24px 0;border-bottom:1px solid rgba(23,59,77,.15);scroll-margin-top:120px}
+.num{font-family:'Instrument Serif',serif;font-style:italic;color:var(--verde);font-size:28px;line-height:1.1;flex:none}
+.lista h3{font-size:28px;line-height:1.15;margin-bottom:8px}
+.lista p{font-size:15px;line-height:1.55;color:rgba(39,54,61,.8);margin-top:8px}
+.lista p b{font-weight:600;color:var(--pet)}
+details.lentes summary{cursor:pointer;list-style:none;font-size:14px;font-weight:600;color:var(--pet);margin-top:12px;display:inline-flex;gap:8px}
+details.lentes summary::-webkit-details-marker{display:none}
+details.lentes summary span{color:var(--verde)}
+details.lentes[open] summary span{transform:rotate(45deg)}
+details.lentes p{background:rgba(153,196,199,.25);padding:16px 18px;border-radius:4px}
+/* marquee */
+.marquee{overflow:hidden;padding:46px 0;background:var(--bm)}
+.marquee .track{display:flex;gap:36px;width:max-content;animation:mq 40s linear infinite;align-items:center}
+.marquee span{font-family:'Instrument Serif',serif;font-style:italic;font-size:40px;color:rgba(23,59,77,.55);white-space:nowrap}
+.marquee .star{width:18px;height:18px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* sobre */
+.sobre{position:relative;overflow:hidden;background:var(--bm)}
+.sobre .wrap{position:relative;z-index:2;padding:140px 0}
+.sobre .txt{max-width:600px}
+.sobre h2{font-size:62px;margin-bottom:26px}
+.sobre .foto{position:absolute;right:0;top:0;bottom:0;width:46%}
+.sobre .foto img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.sobre .foto:before{content:"";position:absolute;inset:0 auto 0 0;width:40%;background:linear-gradient(90deg,var(--bm),rgba(246,248,246,0));z-index:1}
+.creds{list-style:none;margin:26px 0;display:grid;gap:10px}
+.creds li{display:flex;gap:12px;font-size:15px;line-height:1.5;color:var(--pet)}
+.creds .star{width:10px;height:10px;margin-top:6px}
+blockquote{margin:30px 0 20px}
+blockquote:before{content:"“";display:block;font-family:'Instrument Serif',serif;font-size:72px;line-height:.8;color:var(--verde);height:40px}
+blockquote p{font-family:'Instrument Serif',serif;font-style:italic;font-size:25px;line-height:1.35;color:var(--pet)}
+.assin{font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(39,54,61,.6);margin-bottom:28px}
+/* consulta */
+.consulta{background:var(--tint);padding:140px 0}
+.consulta .wrap{display:grid;grid-template-columns:440px 1fr;gap:110px}
+.consulta h2{font-size:52px;margin-bottom:24px}
+.consulta .muted{margin-bottom:32px}
+.numlist{list-style:none;border-top:1px solid rgba(23,59,77,.15)}
+.numlist li{display:flex;align-items:center;gap:36px;padding:26px 0;border-bottom:1px solid rgba(23,59,77,.15);font-family:'Instrument Serif',serif;font-size:26px;line-height:1.2;color:var(--pet)}
+.numlist .num{font-size:30px}
+/* cirurgia */
+.cirurgia{position:relative;padding:130px 0;background:url(assets/lentes-de-prova.webp) center/cover}
+.cirurgia:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,59,77,.97),rgba(23,59,77,.88) 55%,rgba(23,59,77,.45))}
+.cirurgia .wrap{position:relative}
+.cirurgia .in{max-width:680px}
+.cirurgia h2{font-size:58px;margin-bottom:30px}
+.passos{list-style:none;margin-bottom:36px}
+.passos li{display:flex;align-items:center;gap:28px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.18);color:#fff;font-size:18px;line-height:1.5}
+.passos .num{color:var(--nev);font-size:30px}
+/* atendimento */
+.atend{background:#fff;padding:140px 0}
+.atend .head{display:flex;justify-content:space-between;align-items:flex-end;gap:60px;margin-bottom:48px}
+.atend h2{font-size:58px;max-width:620px}
+.atend .head p{max-width:440px}
+.cat{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(23,59,77,.18);padding-bottom:18px;margin-bottom:44px}
+.cat h3{font-style:italic;color:var(--verde);font-size:34px}
+.cat small{font-size:12px;font-weight:500;letter-spacing:.1em;color:rgba(39,54,61,.6)}
+.exames{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 48px;margin-bottom:48px}
+.exames div>p:first-child{display:flex;justify-content:space-between;align-items:center;font-family:'Instrument Serif',serif;font-size:28px;color:var(--pet);margin-bottom:10px}
+.exames div>p:first-child span{font-style:italic;color:var(--verde);font-size:20px}
+.exames div>p+p{font-size:15px;line-height:1.55;color:rgba(39,54,61,.78)}
+.local{display:grid;grid-template-columns:460px 1fr;gap:24px}
+.end{background:var(--tint);padding:46px 44px;display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.end small{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--verde)}
+.end address{font-style:normal;font-family:'Instrument Serif',serif;font-size:28px;line-height:1.2;color:var(--pet)}
+.end p{font-size:15px;color:rgba(39,54,61,.8)}
+.local iframe{width:100%;height:100%;min-height:383px;border:0;filter:grayscale(.3)}
+/* faq */
+.faq{padding:140px 0;background:var(--bm)}
+.faq .wrap{display:grid;grid-template-columns:420px 1fr;gap:110px;align-items:start}
+.faq h2{font-size:62px;margin-bottom:30px}
+.acc{border-top:1px solid rgba(23,59,77,.18)}
+.acc details{border-bottom:1px solid rgba(23,59,77,.18);padding:22px 0}
+.acc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font-weight:500;font-size:17px;color:var(--pet)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:"+";color:var(--verde);font-size:22px;line-height:1;font-weight:400}
+.acc details[open] summary:after{content:"−"}
+.acc p{font-size:15px;color:rgba(39,54,61,.8);margin-top:12px;max-width:560px}
+/* fechamento */
+.fecha{background:var(--tint);padding:150px 0;text-align:center}
+.fecha .eye{justify-content:center}
+.fecha h2{font-size:70px;margin-bottom:30px}
+.fecha h2 em{display:block}
+.fecha p.muted{max-width:640px;margin:0 auto 34px;font-size:18px}
+.princ{display:flex;justify-content:center;flex-wrap:wrap;gap:16px 36px;margin-top:44px;font-family:'Instrument Serif',serif;font-style:italic;font-size:22px;color:var(--pet)}
+.princ span{display:flex;align-items:center;gap:12px}
+/* rodapé */
+footer{background:var(--pet);color:#fff;padding:90px 0 44px;position:relative;overflow:hidden}
+footer .wm{position:absolute;width:620px;right:-80px;top:-60px;opacity:.07}
+footer .cols{display:flex;justify-content:space-between;gap:40px;position:relative}
+footer .cols img{height:56px;width:auto}
+footer small{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--nev);margin-bottom:12px}
+footer p,footer address{font-size:15px;font-style:normal;line-height:1.65}
+footer .legal{display:flex;justify-content:space-between;gap:24px;border-top:1px solid rgba(255,255,255,.15);margin-top:56px;padding-top:24px;font-size:13px;color:var(--nev);position:relative}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.reveal.ativo{opacity:1;transform:none}
+
+/* ===== TABLET ===== */
+@media (max-width:1199px){
+ :root{--pad:40px}
+ nav{display:none}
+ .hero .wrap{min-height:0}
+ .hero h1{font-size:60px}
+ .hero-txt{padding:80px 0}
+ .faixa .wrap{grid-template-columns:repeat(2,1fr)}
+ .servicos{grid-template-columns:1fr}
+ .servicos>img{height:420px}
+ .servicos .cont{padding:90px 40px;max-width:none}
+ .sobre .foto{position:relative;width:100%;height:560px}
+ .sobre .foto:before{display:none}
+ .sobre .wrap{padding:80px 0 100px}
+ .sobre{display:flex;flex-direction:column}
+ .consulta .wrap,.faq .wrap{grid-template-columns:1fr;gap:48px}
+ .consulta,.atend,.faq{padding:100px 0}
+ .atend .head{flex-direction:column;align-items:flex-start;gap:24px}
+ .exames{grid-template-columns:repeat(2,1fr)}
+ .local{grid-template-columns:1fr}
+ .local iframe{min-height:320px}
+ .fecha{padding:110px 0}.fecha h2{font-size:56px}
+ footer .cols{flex-wrap:wrap}
+}
+/* ===== MOBILE (412) ===== */
+@media (max-width:767px){
+ body{font-size:16px}
+ header .wrap{padding:16px 0}
+ header .logo img{height:44px}
+ header .btn{display:none}
+ .hero .wrap{grid-template-columns:1fr}
+ .hero-txt{padding:40px 0 36px}
+ .hero h1{font-size:40px;margin-bottom:22px}
+ .hero p.sub{font-size:16px}
+ .hero .btn,.mob-full{display:flex;width:100%;justify-content:space-between}
+ .hero-img img{max-width:100%}
+ .hero .wm{width:520px;left:-10%;top:auto;bottom:-80px}
+ .faixa{padding:36px 0}.faixa .wrap{grid-template-columns:1fr;gap:22px}
+ .servicos>img{height:320px}
+ .servicos .cont{padding:72px 24px}
+ .servicos h2,.consulta h2{font-size:34px}
+ .lista li{gap:18px}.lista h3{font-size:24px}.num{font-size:24px}
+ .marquee{padding:28px 0}.marquee span{font-size:28px}
+ .sobre .foto{height:460px}
+ .sobre .wrap{padding:56px 0 72px}
+ .sobre h2,.faq h2{font-size:36px}
+ blockquote p{font-size:20px}
+ .consulta,.atend,.faq{padding:80px 0}
+ .numlist li{font-size:20px;gap:20px}.numlist .num{font-size:24px}
+ .cirurgia{padding:72px 0}.cirurgia h2,.atend h2{font-size:34px}
+ .passos li{font-size:16px;gap:20px}.passos .num{font-size:24px}
+ .cat h3{font-size:26px}
+ .exames{grid-template-columns:1fr;gap:24px}
+ .exames div>p:first-child{font-size:24px}
+ .end{padding:36px 24px}.end address{font-size:24px}
+ .local iframe{min-height:260px}
+ .fecha{padding:80px 0}.fecha h2{font-size:40px}
+ .princ{flex-direction:column;gap:10px;font-size:18px}.princ .star{display:none}
+ .btn{font-size:16px}
+ footer{padding:72px 0 40px}
+ footer .cols{flex-direction:column;gap:28px}
+ footer .legal{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){.marquee .track,.btn:after{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="seta" viewBox="0 0 16 14"><path d="M1 7h14M9 1l6 6-6 6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="star" viewBox="0 0 12 12"><path d="M6 0 7.3 4.7 12 6 7.3 7.3 6 12 4.7 7.3 0 6 4.7 4.7Z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#topo" aria-label="Dr. Gabriel Voltani, início"><img src="assets/logo-horizontal.svg" alt="Gabriel Voltani · Cirurgia Oftalmológica" width="205" height="56"></a>
+  <nav aria-label="Menu"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#consulta">A consulta</a><a href="#atendimento">Atendimento</a><a href="#duvidas">Dúvidas</a></nav>
+  <a class="btn wa" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+ <img class="wm" src="assets/simbolo.svg" alt="" aria-hidden="true">
+ <div class="wrap">
+  <div class="hero-txt">
+   <p class="eye pre">Oftalmologia · Laranjal Paulista/SP<br>Consulta, catarata, glaucoma e ceratocone</p>
+   <h1>Cuidar da sua visão <em>com calma, aqui em Laranjal&nbsp;Paulista.</em></h1>
+   <p class="sub muted">Consulta oftalmológica completa, exame de vista e avaliação de catarata, glaucoma e córnea com o Dr. Gabriel Voltani, com tempo para entender o seu&nbsp;caso.</p>
+   <a class="btn wa" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+   <p class="selo"><svg class="star"><use href="#star"/></svg>Atendimento com horário agendado. Poucas vagas por&nbsp;dia.</p>
+   <p class="reg">CRM-SP 238306 · RQE 149869</p>
+  </div>
+  <div class="hero-img"><img src="assets/gabriel-voltani-oftalmologista.webp" alt="Dr. Gabriel Voltani, oftalmologista em Laranjal Paulista" width="1100" height="1600" fetchpriority="high"></div>
+ </div>
+</section>
+
+<section class="faixa" aria-label="Destaques">
+ <div class="wrap">
+  <div><b><svg class="star"><use href="#star"/></svg>Oftalmologista</b><span>CRM-SP 238306 · RQE 149869</span></div>
+  <div><b><svg class="star"><use href="#star"/></svg>Pós especialização</b><span>Cirurgias de segmento anterior, Banco de Olhos de Sorocaba</span></div>
+  <div><b><svg class="star"><use href="#star"/></svg>Catarata, glaucoma e córnea</b><span>Do exame de vista à cirurgia</span></div>
+  <div><b><svg class="star"><use href="#star"/></svg>Laranjal Paulista e região</b><span>Atendimento com hora marcada</span></div>
+ </div>
+</section>
+
+<section class="servicos" id="servicos">
+ <img src="assets/exame-oftalmologico.webp" alt="Exame oftalmológico na lâmpada de fenda" loading="lazy" width="1000" height="1500">
+ <div class="cont reveal">
+  <p class="eye">01 · Serviços</p>
+  <h2>Do exame de vista à cirurgia, <em>cuidado completo dos seus&nbsp;olhos</em></h2>
+  <p class="muted">Da consulta de rotina ao acompanhamento de doenças que pedem cuidado continuado, tudo começa com um exame detalhado, aqui em Laranjal&nbsp;Paulista.</p>
+  <ul class="lista">
+   <li id="consulta-oftalmologica"><span class="num">01.</span><div><h3>Consulta oftalmológica e exame de&nbsp;vista</h3><p><b>Quando procurar:</b> dificuldade para ler de perto, visão embaçada, dor de cabeça ao ler, óculos que já não ajudam ou mais de um ano sem&nbsp;consultar.</p><p><b>O que é feito:</b> exame completo dos olhos, medida do grau para óculos e avaliação da saúde do&nbsp;olho.</p></div></li>
+   <li id="catarata"><span class="num">02.</span><div><h3>Catarata</h3><p><b>Quando procurar:</b> visão ruim mesmo com óculos novos, faróis que espalham à noite, cores mais&nbsp;apagadas.</p><p><b>O que é feito:</b> avaliação do cristalino, exames para o cálculo da lente e cirurgia quando indicada. A catarata não se trata com colírio nem com grau de&nbsp;óculos.</p>
+    <details class="lentes"><summary>Ler mais sobre as lentes <span>+</span></summary><p>A escolha da lente a ser implantada define o resultado. Existem centenas de modelos diferentes para objetivos diferentes, e nem sempre o último lançamento é o melhor para você. A lente certa é a que combina com o olho, sua rotina e seu&nbsp;lazer.</p></details></div></li>
+   <li id="glaucoma"><span class="num">03.</span><div><h3>Glaucoma</h3><p><b>Quando procurar:</b> quando há casos de glaucoma na família, quando se usa um grau alto e a partir dos 40 anos. No começo, o glaucoma raramente dá qualquer&nbsp;sinal.</p><p><b>O que é feito:</b> medida da pressão do olho, avaliação do nervo óptico. O tratamento é com laser, colírios ou&nbsp;cirurgia.</p></div></li>
+   <li id="cornea"><span class="num">04.</span><div><h3>Doenças da córnea</h3><p><b>Quando procurar:</b> o grau do óculos muda com frequência, dor de cabeça ao final do dia, luzes à noite ficam&nbsp;espalhadas.</p><p><b>O que é feito:</b> avaliação da córnea, buscando sinais precoces de necessidade de acompanhamento&nbsp;especializado.</p></div></li>
+  </ul>
+  <a class="btn wa mob-full" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+ </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+ <span>Exame de vista</span><svg class="star"><use href="#star"/></svg><span>Catarata</span><svg class="star"><use href="#star"/></svg><span>Glaucoma</span><svg class="star"><use href="#star"/></svg><span>Ceratocone</span><svg class="star"><use href="#star"/></svg><span>Doenças da córnea</span><svg class="star"><use href="#star"/></svg><span>Consulta oftalmológica</span><svg class="star"><use href="#star"/></svg>
+ <span>Exame de vista</span><svg class="star"><use href="#star"/></svg><span>Catarata</span><svg class="star"><use href="#star"/></svg><span>Glaucoma</span><svg class="star"><use href="#star"/></svg><span>Ceratocone</span><svg class="star"><use href="#star"/></svg><span>Doenças da córnea</span><svg class="star"><use href="#star"/></svg><span>Consulta oftalmológica</span><svg class="star"><use href="#star"/></svg>
+</div></div>
+
+<section class="sobre" id="sobre">
+ <div class="foto"><img src="assets/dr-gabriel-voltani-jaleco.webp" alt="Dr. Gabriel Voltani de jaleco branco" loading="lazy" width="900" height="1350"></div>
+ <div class="wrap">
+  <div class="txt reveal">
+   <p class="eye">02 · Quem vai cuidar da sua visão</p>
+   <h2>Prazer, eu sou o <em style="display:block">Dr. Gabriel Voltani</em></h2>
+   <p class="muted">Oftalmologista, cuida da saúde dos seus olhos do exame de rotina à cirurgia de catarata, glaucoma e córnea. Atende em Laranjal Paulista para que você faça a avaliação completa perto de casa, com tempo para explicar e acompanhar de&nbsp;perto.</p>
+   <ul class="creds">
+    <li><svg class="star"><use href="#star"/></svg>Graduação em Medicina, Unesp</li>
+    <li><svg class="star"><use href="#star"/></svg>Residência em Oftalmologia, Banco de Olhos de Sorocaba (BOS)</li>
+    <li><svg class="star"><use href="#star"/></svg>Fellowship Córnea e Glaucoma, BOS</li>
+    <li><svg class="star"><use href="#star"/></svg>Eleito Melhor Médico Residente em Oftalmologia</li>
+    <li><svg class="star"><use href="#star"/></svg>Membro da Sociedade Brasileira de Catarata e Cirurgia Refrativa (ABCCR/BRASCRS)</li>
+    <li><svg class="star"><use href="#star"/></svg>Membro da Academia Americana de Oftalmologia (AAO)</li>
+   </ul>
+   <blockquote><p>Opero catarata, glaucoma e córnea toda semana. Mas, seja para trocar o grau dos óculos ou para decidir uma cirurgia, tudo começa com uma boa consulta: entender o seu olho, a sua rotina e explicar com calma o que faz sentido para você. Só indico cirurgia quando ela é de fato&nbsp;necessária.</p></blockquote>
+   <p class="assin">Dr. Gabriel Voltani · CRM-SP 238306 · RQE 149869</p>
+   <a class="btn wa mob-full" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+  </div>
+ </div>
+</section>
+
+<section class="consulta" id="consulta">
+ <div class="wrap">
+  <div class="reveal">
+   <p class="eye">03 · A consulta</p>
+   <h2>Uma consulta completa, <em style="display:block">do grau dos óculos ao&nbsp;diagnóstico</em></h2>
+   <p class="muted">A consulta tem o tempo que um exame sério exige: hora marcada, sem fila e sem&nbsp;pressa.</p>
+   <a class="btn wa mob-full" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+  </div>
+  <ol class="numlist reveal">
+   <li><span class="num">01.</span>Exame completo dos olhos</li>
+   <li><span class="num">02.</span>Medida do grau para óculos, quando&nbsp;necessário</li>
+   <li><span class="num">03.</span>Medida da pressão do olho e rastreio de&nbsp;glaucoma</li>
+   <li><span class="num">04.</span>Avaliação do cristalino, da córnea e do fundo do&nbsp;olho</li>
+   <li><span class="num">05.</span>Tempo para o médico explicar o seu caso e tirar todas as&nbsp;dúvidas</li>
+   <li><span class="num">06.</span>Uma conduta clara no final: o que fazer, quando e por&nbsp;quê</li>
+  </ol>
+ </div>
+</section>
+
+<section class="cirurgia on-dark">
+ <div class="wrap"><div class="in reveal">
+  <p class="eye">04 · Se precisar de cirurgia</p>
+  <h2>Se precisar de cirurgia, <em style="display:block">em 3 passos</em></h2>
+  <ol class="passos">
+   <li><span class="num">01.</span>Plano pensado junto com você: o procedimento, a lente (no caso da catarata) e o melhor&nbsp;momento.</li>
+   <li><span class="num">02.</span>Cirurgia sem internação, com alta no mesmo&nbsp;dia.</li>
+   <li><span class="num">03.</span>Recuperação acompanhada, com retornos e orientações&nbsp;claras.</li>
+  </ol>
+  <a class="btn claro wa mob-full" href="#"><span>Quero dar o primeiro passo</span><i><svg><use href="#seta"/></svg></i></a>
+ </div></div>
+</section>
+
+<section class="atend" id="atendimento">
+ <div class="wrap">
+  <div class="head reveal">
+   <div><p class="eye">05 · Atendimento em Laranjal Paulista</p><h2>Oftalmologista em Laranjal <em style="display:block">Paulista e região</em></h2></div>
+   <p class="muted">Se você é de Laranjal, a consulta e os exames ficam do seu lado. Se vem de uma cidade vizinha, encontra aqui perto um oftalmologista que trata catarata, glaucoma e córnea, sem precisar ir até um grande centro. A avaliação e os exames são feitos no próprio&nbsp;consultório.</p>
+  </div>
+  <div class="cat"><h3>Exames no consultório</h3><small>01 a 06</small></div>
+  <div class="exames">
+   <div><p>Refração <span>01</span></p><p>O grau exato para os seus&nbsp;óculos.</p></div>
+   <div><p>Biometria <span>02</span></p><p>Medimos o seu olho em detalhe para calcular o grau exato da lente da&nbsp;catarata.</p></div>
+   <div><p>Tonometria <span>03</span></p><p>Medida da pressão dentro do olho, o principal sinal de alerta do&nbsp;glaucoma.</p></div>
+   <div><p>Biomicroscopia <span>04</span></p><p>Exame detalhado da frente do olho, da córnea e do cristalino, onde a catarata&nbsp;aparece.</p></div>
+   <div><p>Mapeamento de retina <span>05</span></p><p>Avaliação do fundo do olho para confirmar que a retina e o nervo óptico estão&nbsp;saudáveis.</p></div>
+   <div><p>Gonioscopia <span>06</span></p><p>Exame das estruturas internas de drenagem do&nbsp;olho.</p></div>
+  </div>
+  <div class="local">
+   <div class="end">
+    <small>Endereço e datas</small>
+    <address>Rua Barão do Rio Branco, 389<br>Centro, Laranjal Paulista/SP<br>18500-001</address>
+    <p>Atendimento em horários agendados. Consulte as datas pelo&nbsp;WhatsApp.</p>
+    <a class="btn wa mob-full" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+   </div>
+   <iframe title="Mapa do consultório" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Bar%C3%A3o+do+Rio+Branco,+389,+Centro,+Laranjal+Paulista+-+SP,+18500-001&output=embed"></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="faq" id="duvidas">
+ <div class="wrap">
+  <div>
+   <p class="eye">06 · Dúvidas</p>
+   <h2>Perguntas <em style="display:block">frequentes</em></h2>
+   <a class="btn wa mob-full" href="#"><span>Falar com a equipe no WhatsApp</span><i><svg><use href="#seta"/></svg></i></a>
+  </div>
+  <div class="acc">
+   <details open><summary>Quando devo procurar um oftalmologista?</summary><p>Se a visão mudou, se os óculos já não ajudam ou se faz mais de um ano da última consulta. Depois dos 40 anos, o exame anual ajuda a diagnosticar precocemente problemas como catarata e&nbsp;glaucoma.</p></details>
+   <details><summary>O doutor faz exame de vista para óculos?</summary><p>Sim. A consulta inclui a medida do grau e a avaliação completa da saúde dos&nbsp;olhos.</p></details>
+   <details><summary>Como sei se tenho glaucoma?</summary><p>No começo, o glaucoma não dá sintomas. O diagnóstico começa pela medida da pressão do olho e avaliação do nervo óptico, que são feitos na&nbsp;consulta.</p></details>
+   <details><summary>A cirurgia de catarata é segura?</summary><p>É a cirurgia mais realizada no mundo, feita com técnica minimamente invasiva e sem internação. Na consulta, o Dr. Gabriel explica os cuidados do seu caso&nbsp;específico.</p></details>
+   <details><summary>Vou conseguir ficar sem óculos?</summary><p>Depende do tipo de lente e das características do seu olho. Muitos pacientes reduzem bastante a dependência dos óculos. Na consulta, o Dr. Gabriel mostra o que é possível no seu&nbsp;caso.</p></details>
+   <details><summary>Como é a recuperação?</summary><p>A maioria dos pacientes volta às atividades leves em poucos dias. Você recebe orientações claras e o acompanhamento das revisões depois da&nbsp;cirurgia.</p></details>
+   <details><summary>Onde é feita a cirurgia?</summary><p>Em Sorocaba, na clínica [confirmar&nbsp;nome].</p></details>
+   <details><summary>O doutor atende por convênio?</summary><p>Sim, atendemos Santa Casa Saúde Piracicaba e cartão SIM&nbsp;SINAM.</p></details>
+   <details><summary>Quanto custa a consulta?</summary><p>A consulta particular custa R$ 400 e inclui o exame&nbsp;completo.</p></details>
+   <details><summary>Em quais dias o doutor atende em Laranjal?</summary><p>O atendimento acontece em períodos específicos. Chame no WhatsApp para saber as próximas datas e agendar o seu&nbsp;horário.</p></details>
+   <details><summary>Estou buscando uma segunda opinião. Faz sentido marcar?</summary><p>Faz, sim. Cirurgias oftalmológicas têm resultados duradouros, então é importante decidir com segurança. As cirurgias são sempre individualizadas e muitos casos podem ser acompanhados sem&nbsp;pressa.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="fecha">
+ <div class="wrap reveal">
+  <p class="eye">07 · Agende</p>
+  <h2>O cuidado com os olhos&nbsp;começa <em>antes de a visão piorar.</em></h2>
+  <p class="muted">Agende uma consulta com o Dr. Gabriel aqui em Laranjal Paulista e descubra, com calma, qual é o melhor caminho para o seu caso. Consultas somente por agendamento&nbsp;prévio.</p>
+  <a class="btn wa" href="#"><span>Agendar consulta pelo WhatsApp</span><i><svg><use href="#seta"/></svg></i></a>
+  <div class="princ"><span><svg class="star"><use href="#star"/></svg>Explicação clara, sem pressa</span><span><svg class="star"><use href="#star"/></svg>Cirurgia só quando há necessidade</span><span><svg class="star"><use href="#star"/></svg>Acompanhamento do exame à recuperação</span></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <img class="wm" src="assets/simbolo.svg" alt="" aria-hidden="true">
+ <div class="wrap">
+  <div class="cols">
+   <img src="assets/logo-branco.svg" alt="Gabriel Voltani · Cirurgia Oftalmológica" width="205" height="56" loading="lazy">
+   <div><small>Contato</small><p><a class="wa" href="#">WhatsApp (19) 97819-5672</a></p></div>
+   <div><small>Endereço</small><address>Rua Barão do Rio Branco, 389<br>Centro, Laranjal Paulista/SP<br>18500-001</address></div>
+   <div><small>Atendimento</small><p>Somente com horário agendado</p></div>
+  </div>
+  <div class="legal"><span>Dr. Gabriel Voltani · Oftalmologista · CRM-SP&nbsp;238306 · RQE&nbsp;149869</span><span>Este site não substitui uma consulta médica. Procure sempre um especialista.</span></div>
+ </div>
+</footer>
+
+<script>
+const WA='https://wa.me/5519978195672?text='+encodeURIComponent('Olá! Gostaria de agendar uma consulta com o Dr. Gabriel Voltani.');
+document.querySelectorAll('a.wa').forEach(a=>{a.href=WA;a.target='_blank';a.rel='noopener'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('ativo');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
