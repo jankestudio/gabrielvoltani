@@ -55,7 +55,7 @@ nav a:hover{color:var(--verde)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:end;min-height:760px}
 .hero-txt{min-width:0;padding:120px 0 110px;position:relative;z-index:2;max-width:640px}
 .hero .pre{font-size:12px;line-height:1.7}
-.hero h1{font-size:78px;line-height:1;letter-spacing:-.015em;margin-bottom:30px}
+.hero h1{text-wrap:wrap;font-size:78px;line-height:1;letter-spacing:-.015em;margin-bottom:30px}
 .hero h1 em{display:block}
 .hero p.sub{font-size:18px;max-width:540px;margin-bottom:34px}
 .selo{display:flex;align-items:center;gap:10px;font-size:14px;margin-top:22px}
@@ -179,7 +179,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  :root{--pad:40px}
  nav{display:none}
  .hero .wrap{min-height:0}
- .hero h1{font-size:60px}
+ .hero h1{font-size:52px}
+ .hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px}
  .hero-txt{padding:80px 0}
  .faixa .wrap{grid-template-columns:repeat(2,1fr)}
  .servicos{grid-template-columns:minmax(0,1fr)}
@@ -311,7 +312,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  <div class="wrap">
   <div class="hero-txt">
    <p class="eye pre">Oftalmologia · Laranjal Paulista/SP<br>Consulta, catarata, glaucoma e ceratocone</p>
-   <h1>Cuidar da sua visão <em>com calma, aqui em Laranjal&nbsp;Paulista.</em></h1>
+   <h1>Cuidar da sua visão <em>com calma, aqui&nbsp;em Laranjal&nbsp;Paulista.</em></h1>
    <p class="sub muted">Consulta oftalmológica completa, exame de vista e avaliação de catarata, glaucoma e córnea com o Dr. Gabriel Voltani, com tempo para entender o seu&nbsp;caso.</p>
    <a class="btn wa" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
    <p class="selo"><svg class="star"><use href="#star"/></svg>Atendimento com horário agendado. Poucas vagas por&nbsp;dia.</p>
