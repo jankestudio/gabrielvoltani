@@ -54,7 +54,7 @@ nav a:hover{color:var(--verde)}
 .hero{position:relative;overflow:hidden;background:var(--bm)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:end;min-height:760px}
 .hero-txt{min-width:0;padding:120px 0 110px;position:relative;z-index:2;max-width:640px}
-.hero .pre{font-size:12px;line-height:1.7}
+.hero .pre{font-size:12px;line-height:1.7}.hero .pre .l1,.hero .pre .l2{display:block;white-space:nowrap}
 .hero h1{text-wrap:wrap;font-size:78px;line-height:1;letter-spacing:-.015em;margin-bottom:30px}
 .hero h1 em{display:block}
 .hero p.sub{font-size:18px;max-width:540px;margin-bottom:34px}
@@ -289,6 +289,46 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  [data-a=zoom]{transform:scale(1.04);filter:none}
  .parallax{transform:none!important}
 }
+
+/* menu hamburguer (tablet e celular) */
+.burger{display:none;width:48px;height:48px;border:0;background:var(--pet);border-radius:50%;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;position:relative;z-index:60}
+.burger span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .3s,opacity .3s}
+.menu-aberto .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}.menu-aberto .burger span:nth-child(2){opacity:0}.menu-aberto .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media (max-width:1199px){
+ .burger{display:flex}
+ header .hd-btn{display:none}
+ nav{display:flex;position:fixed;inset:0;background:var(--bm);flex-direction:column;justify-content:center;padding:0 32px;gap:22px;font-family:'Instrument Serif',serif;font-size:40px;font-weight:400;color:var(--pet);opacity:0;pointer-events:none;transition:opacity .35s;z-index:55}
+ nav a{border-bottom:1px solid rgba(23,59,77,.12);padding-bottom:14px}
+ .menu-aberto nav{opacity:1;pointer-events:auto}
+ .menu-aberto{overflow:hidden}
+}
+/* ===== MOBILE · ajustes finais ===== */
+@media (max-width:767px){
+ header .logo img{height:54px}
+ .hero .pre{font-size:clamp(10px,2.9vw,12px);letter-spacing:.07em}.hero .pre:before{display:none}
+ .hero h1{font-size:46px;line-height:1.02}
+ .selo{white-space:nowrap;font-size:clamp(11px,3.15vw,13px);align-items:center}.selo .star{margin-top:0}
+ .hero-img{height:430px;overflow:hidden;align-items:flex-start}
+ .hero-img img{width:138%;max-width:none;margin-left:-19%}
+ .btn,.btn.mob-full,.fecha .btn,.hero .btn{display:flex;width:100%;justify-content:center;gap:16px;padding:9px 9px 9px 26px;font-size:16px;min-height:64px}
+ .btn i{width:46px;height:46px}
+ .servicos h2,.consulta h2,.cirurgia h2,.atend h2,.sobre h2,.faq h2{font-size:40px;line-height:1.05;max-width:none;width:100%;text-wrap:balance}
+ .servicos h2 em,.sobre h2 em,.consulta h2 em,.cirurgia h2 em,.atend h2 em{display:inline}
+ .sobre .txt{max-width:none}
+ blockquote p{font-style:normal;font-size:22px;line-height:1.4}
+ .assin{white-space:nowrap;font-size:clamp(9px,2.7vw,11px);letter-spacing:.05em}
+ .numlist li{font-size:22px;line-height:1.25}.numlist .num{font-style:normal;font-size:22px}
+ .end{padding:32px 22px}.end address{font-size:30px;line-height:1.15}.end address br{display:none}.end address span{display:block}
+ .faq .wrap{display:flex;flex-direction:column}
+ .faq .wrap>div:first-child{display:contents}
+ .faq .eye{order:1}.faq h2{order:2}.faq .acc{order:3}.faq .wrap>div:first-child .btn{order:4;margin-top:28px}
+ .faq h2 em{display:inline}.faq h2{font-size:40px;white-space:nowrap}
+ .acc summary{font-size:17px;text-wrap:balance}
+ .fecha h2{font-size:42px;line-height:1.05}.fecha h2 em{display:inline}
+ footer .cols{align-items:flex-start}
+ footer .cols img{height:52px}
+ footer .wm{width:760px;right:auto;left:-180px;top:40px;opacity:.06}
+}
 @media (prefers-reduced-motion:reduce){.marquee .track,.btn:after{animation:none}[data-a]{opacity:1!important;transform:none!important;filter:none!important}}
 </style>
 </head>
@@ -302,7 +342,8 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  <div class="wrap">
   <a class="logo" href="#topo" aria-label="Dr. Gabriel Voltani, início"><img src="assets/logo-horizontal.svg" alt="Gabriel Voltani · Cirurgia Oftalmológica" width="205" height="56"></a>
   <nav aria-label="Menu"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#consulta">A consulta</a><a href="#atendimento">Atendimento</a><a href="#duvidas">Dúvidas</a></nav>
-  <a class="btn wa" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+  <a class="btn wa hd-btn" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
  </div>
 </header>
 
@@ -311,7 +352,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  <img class="wm" src="assets/simbolo.svg" alt="" aria-hidden="true">
  <div class="wrap">
   <div class="hero-txt">
-   <p class="eye pre">Oftalmologia · Laranjal Paulista/SP<br>Consulta, catarata, glaucoma e ceratocone</p>
+   <p class="eye pre"><span><span class="l1">Oftalmologia · Laranjal Paulista/SP</span><span class="l2">Consulta, catarata, glaucoma e ceratocone</span></span></p>
    <h1>Cuidar da sua visão <em>com calma, aqui&nbsp;em Laranjal&nbsp;Paulista.</em></h1>
    <p class="sub muted">Consulta oftalmológica completa, exame de vista e avaliação de catarata, glaucoma e córnea com o Dr. Gabriel Voltani, com tempo para entender o seu&nbsp;caso.</p>
    <a class="btn wa" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
@@ -425,7 +466,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
   <div class="local">
    <div class="end">
     <small>Endereço e datas</small>
-    <address>Rua Barão do Rio Branco, 389<br>Centro, Laranjal Paulista/SP<br>18500-001</address>
+    <address><span>Rua Barão do Rio Branco, 389</span><br><span>Centro, Laranjal Paulista/SP</span><br><span>18500-001</span></address>
     <p>Atendimento em horários agendados. Consulte as datas pelo&nbsp;WhatsApp.</p>
     <a class="btn wa mob-full" href="#"><span>Agendar minha consulta</span><i><svg><use href="#seta"/></svg></i></a>
    </div>
@@ -491,6 +532,8 @@ document.querySelectorAll('p,li,summary,.faixa b,.faixa span').forEach(el=>{
  if(!last||last.parentElement.closest('.num'))return;const t=last.data.replace(/\s+$/,'');if(/\u00A0/.test(t.slice(-25)))return;
  const i=t.lastIndexOf(' ');if(i<=0)return;const prev=t.slice(0,i).split(/\s/).pop();
  if((prev+t.slice(i+1)).length<=20)last.data=t.slice(0,i)+'\u00A0'+t.slice(i+1)+last.data.slice(t.length);});
+const bg=document.querySelector('.burger');bg.addEventListener('click',()=>{const a=document.body.classList.toggle('menu-aberto');bg.setAttribute('aria-expanded',a)});
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-aberto');bg.setAttribute('aria-expanded',false)}));
 const reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const desk=matchMedia('(min-width:1200px) and (hover:hover)').matches;
 const marca=(sel,a,stag)=>document.querySelectorAll(sel).forEach((el,i)=>{if(el.dataset.a)return;el.dataset.a=a;if(stag)el.style.setProperty('--d',(i%stag*0.08)+'s')});
