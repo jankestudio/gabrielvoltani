@@ -309,8 +309,6 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  .hero .pre{font-size:clamp(10px,2.9vw,12px);letter-spacing:.07em}.hero .pre:before{display:none}
  .hero h1{font-size:46px;line-height:1.02}
  .selo{white-space:nowrap;font-size:clamp(11px,3.15vw,13px);align-items:center}.selo .star{margin-top:0}
- .hero-img{height:430px;overflow:hidden;align-items:flex-start}
- .hero-img img{width:138%;max-width:none;margin-left:-19%}
  .btn,.btn.mob-full,.fecha .btn,.hero .btn{display:flex;width:100%;justify-content:center;gap:16px;padding:9px 9px 9px 26px;font-size:16px;min-height:64px}
  .btn i{width:46px;height:46px}
  .servicos h2,.consulta h2,.cirurgia h2,.atend h2,.sobre h2,.faq h2{font-size:40px;line-height:1.05;max-width:none;width:100%;text-wrap:balance}
@@ -330,6 +328,30 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
  footer .cols img{height:52px}
  footer .wm{width:760px;right:auto;left:-180px;top:40px;opacity:.1}
  footer .legal span:first-child{white-space:nowrap;font-size:clamp(9.5px,2.75vw,12px)}
+}
+
+/* ===== MOBILE · textos maiores e marca d'água do rodapé ===== */
+@media (max-width:767px){
+ body{font-size:17px}
+ .muted,.hero p.sub,.fecha p.muted{font-size:17px}
+ .eye{font-size:13px}
+ .reg{font-size:13px}
+ .faixa b{font-size:18px}.faixa span{font-size:15.5px}
+ .lista p{font-size:16px}.lista h3{font-size:27px}
+ details.lentes summary{font-size:15px}
+ .creds li{font-size:16px}
+ .end small,.cat small,footer small{font-size:13px}
+ .end p{font-size:16px}
+ .exames div>p:first-child{font-size:27px}.exames div>p+p{font-size:16px}
+ .passos li{font-size:17px}
+ .acc summary{font-size:18px}.acc p{font-size:16px}
+ .princ{font-size:20px}
+ .servicos h2,.consulta h2,.cirurgia h2,.atend h2,.sobre h2,.faq h2{font-size:42px}
+ .fecha h2{font-size:44px}
+ .cat h3{font-size:28px}
+ footer p,footer address{font-size:16px}
+ footer .legal{font-size:14px}
+ footer .wm{width:170%;max-width:none;left:-35%;right:auto;top:50%;transform:translateY(-50%)!important;opacity:.09}
 }
 @media (prefers-reduced-motion:reduce){.marquee .track,.btn:after{animation:none}[data-a]{opacity:1!important;transform:none!important;filter:none!important}}
 </style>
